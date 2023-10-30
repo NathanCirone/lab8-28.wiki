@@ -1,6 +1,8 @@
 Some things I didn’t understand with this lab was question 3. I wasn’t sure if the message I got from the CMD prompt when trying to send 9999 packets to google.com was because I typed the command wrong, or because you aren’t able to send that many packets to google.
-	I thought it was interesting when pinging something, it always sent 4 packets, unless you specified a different number of packets to send. I also thought it was interesting that when pinging yourself, the time for packets to be sent and received was always 1ms.
-	Some things that I was wondering about was how long it would take to send a packet all the way around the world, and what was the maximum distance you could ping a different computer from, if there even was a maximum distance.
+	
+I thought it was interesting when pinging something, it always sent 4 packets, unless you specified a different number of packets to send. I also thought it was interesting that when pinging yourself, the time for packets to be sent and received was always 1ms.
+	
+Some things that I was wondering about was how long it would take to send a packet all the way around the world, and what was the maximum distance you could ping a different computer from, if there even was a maximum distance.
 
 
 Vocab:
